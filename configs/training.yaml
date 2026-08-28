@@ -1,0 +1,6 @@
+# MARLHF training configuration (Thrust 4).
+algorithm: cooperative_ppo
+preference_model:
+  trajectory_level: true
+reward:
+  credit_assignment: shapley

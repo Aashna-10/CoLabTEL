@@ -1,0 +1,7 @@
+# Top-level pipeline settings: decomposition retry limit, colouring thresholds, etc.
+decomposition:
+  max_retries: 3          # n: max re-decomposition attempts for multi-colour tasks
+  depth_limit: 5
+colouring:
+  similarity_metric: cosine
+  similarity_threshold: 0.7

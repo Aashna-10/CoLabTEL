@@ -1,0 +1,2 @@
+# SLM agent pool registry: model id, skill tags, cost/latency profile.
+agents: []

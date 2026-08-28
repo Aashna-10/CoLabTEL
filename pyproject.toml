@@ -1,0 +1,23 @@
+[project]
+name = "colabtel"
+version = "0.1.0"
+description = "Collaborative intelligence framework based on adaptive networks of specialized SLMs"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "numpy",
+    "pyyaml",
+    "networkx",
+    "transformers",
+    "sentence-transformers",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
